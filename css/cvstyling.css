@@ -1,0 +1,54 @@
+/* .main-div{
+
+width: 80%;
+} */
+
+.fir{
+    border: 2px solid rgb(45, 133, 8);
+}
+
+.first{
+    background-color: rgba(106, 211, 26, 0.184);
+      border: 2px solid rgb(45, 133, 8);
+}
+
+.firstt{
+    
+     
+}
+
+.color{
+     background-color: rgba(106, 211, 26, 0.184);
+     width: 100%;
+     
+     
+}
+
+.col{
+    padding-left: -100px;
+    padding-right: -120px;
+    margin-top: 10px;
+    background-color: rgba(106, 211, 26, 0.184);
+}
+
+.coloor{
+      background-color: rgba(106, 211, 26, 0.184);
+     
+
+    
+}
+
+.obje{
+     background-color: rgba(106, 211, 26, 0.184);
+     
+}
+
+.ull{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.uni{
+     margin-left: 100px;
+}
